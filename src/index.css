@@ -1,0 +1,88 @@
+@import "tailwindcss";
+.one{
+     @apply w-[900px] h-[600px] bg-red-500
+}
+.two{
+     @apply w-full h-[100px]  bg-blue-100 flex
+}
+.three{
+     @apply h-full w-[112.5px] bg-red-100
+}
+.four{
+     @apply w-full h-[33.3px]
+}
+.five{
+     @apply h-full w-[56px]
+}
+.six{
+     @apply w-full h-[11px]
+}
+.seven{
+     @apply w-full h-[12px]
+}
+.eight{
+     @apply w-full h-[33.3px] bg-sky-500
+}
+.nine{
+     @apply h-full w-[112.5px]
+}
+.ten{
+     @apply w-full h-[25px]
+}
+.eleven{
+     @apply w-full h-[25px]
+}
+.twelve{
+     @apply h-full w-[112.5px]
+}
+.thirteen{
+     @apply w-full h-[50px]
+}
+.fourteen{
+     @apply h-full w-[28px]
+}
+.fiveteen{
+     @apply h-full w-[112.5px]
+}
+.sixteen{
+     @apply w-full h-[25px]
+}
+.seventeen{
+     @apply h-full w-[75px]
+}
+.eighteen{
+     @apply h-full w-[37.5px]
+}
+.nineteen{
+     @apply h-full w-[300px]
+}
+.twenty{
+     @apply h-full w-[100px]
+}
+.twentyone{
+     @apply w-full h-[17px]
+}
+.twentytwo{
+     @apply h-full w-[33px]
+}
+.twentythree{
+     @apply w-full h-[25px]
+}
+.jannat{
+     @apply h-full w-[25px]
+}
+.jannat2{
+     @apply h-full w-[300px]
+}
+.jannat3{
+     @apply w-full h-[25px]
+}
+.jannat4{
+     @apply h-full w-[150px]
+}
+.jannat5{
+     @apply w-full h-[12px]
+}
+.jannat6{
+     @apply w-full h-[13px]
+}
