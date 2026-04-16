@@ -4,7 +4,7 @@ import React from 'react'
 const App = () => {
   return (
     <>
-    <div className='one'>
+    <div className='one border'>
       <div className='two'>
         <div className = 'three'>
           <div className='four bg-sky-300'>99</div>

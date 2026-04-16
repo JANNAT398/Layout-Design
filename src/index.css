@@ -86,3 +86,6 @@
 .jannat6{
      @apply w-full h-[13px]
 }
+*{
+     outline: 1px solid black;
+   }
